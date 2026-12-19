@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Chongyao Zhao / 赵崇遥"
 title_separator          : "-"
 name                     : &name "Chongyao Zhao"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Chongyao Zhao — Computer graphics and physical simulation"
 url                      : https://chongyao.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -22,20 +22,12 @@ repository               : "Chongyao/chongyao.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "portrait.png"
   name             : "Chongyao Zhao/ 赵崇遥"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Hangzhou, China"
-  employer         : "Zhejiang University"
-  uri              : # URL
-  email            : "your.email@example.com" 
-  avatar           : "profile.png"
-  name             : "Chongyao Zhao/ 赵崇遥"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
+  bio              : "Zhejiang University graduate · Games industry"
   location: "Hangzhou, China"
-  employer: "Zhejiang University"
+  employer:
   uri              : # URL
   email: "chongyao_zhao1996@qq.com" 
 
@@ -45,9 +37,9 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0002-7401-7051"
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed:
   researchgate     : # URL
   scopus           : # URL
 
