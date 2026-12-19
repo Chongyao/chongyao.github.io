@@ -1,99 +1,89 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>赵崇遥 · Chongyao Zhao</title>
+<title>Chongyao Zhao | Computer Graphics</title>
 <link rel="icon" href="images/portrait.png">
 <style>
+@font-face{font-family:Brands;src:url("assets/webfonts/fa-brands-400.woff2") format("woff2");font-display:block}
+@font-face{font-family:Solid;src:url("assets/webfonts/fa-solid-900.woff2") format("woff2");font-display:block}
 *{box-sizing:border-box}
-body{margin:auto;width:min(1080px,90%);background:#faf9f3;color:#191c29;font:16px/1.65 Arial,"Microsoft YaHei",sans-serif}
-:root{--blue:#343fe2}
-html:lang(en) .zh,html:lang(zh) .en{display:none}
-a,button{color:inherit;text-decoration:none;cursor:pointer}
-a:hover,button:hover{color:var(--blue);text-decoration:underline}
-header,footer,nav,section{display:flex;align-items:center;gap:1.2rem}
-header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid}
-button{background:none;border:1px solid;border-radius:30px;padding:7px 15px;font:inherit}
-header b{font:bold italic 28px Georgia;letter-spacing:-2px;color:var(--blue)}
-section{justify-content:space-between;padding:65px 0}
-section>div{flex:1}
-small,nav,footer{font:600 13px/1.6 monospace}
-small{color:var(--blue);letter-spacing:.06em}
-h1,h2,h3{margin:0;line-height:1.1;font-weight:500}
-h1{font:normal clamp(66px,9vw,114px)/.9 Georgia;letter-spacing:-.065em;margin:24px 0}
-h1 em{color:var(--blue)}
-h1 span{font:500 20px sans-serif;letter-spacing:.15em;margin-left:22px}
-p{max-width:32em;color:#494d5c}
-nav{flex-wrap:wrap;color:var(--blue)}
-figure{position:relative;width:43%;aspect-ratio:1;margin:0;display:grid;place-items:center;background:radial-gradient(#c8c9db 1px,transparent 1px) center/16px 16px;mask-image:radial-gradient(black 59%,transparent 72%)}
-figure:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:#e4e7ff}
-figure img{position:relative;width:61%}
-svg{position:absolute;width:100%;fill:none;stroke:var(--blue);stroke-width:.65;transform:rotate(-22deg)}
-h2{font-size:30px;padding-bottom:18px;border-bottom:2px solid}
-article{display:grid;grid-template-columns:36% 1fr;gap:5%;padding:40px 0;border-bottom:1px solid #c6c6c1;align-items:center}
-article img{width:100%;background:white;object-fit:contain;aspect-ratio:1.5;padding:12px;border-radius:14px}
-h3{font:normal 27px/1.2 Georgia;margin:12px 0}
-article p{margin:10px 0}
-footer{border:0}
-@media(max-width:720px){
- section{flex-direction:column-reverse;align-items:start;padding:24px 0 42px}
- figure{width:230px;align-self:center}
- article{grid-template-columns:1fr;gap:20px;padding:24px 0}
- h3{font-size:23px}
+body{margin:64px auto;width:min(1080px,91%);display:grid;grid-template-columns:220px 1fr;gap:0 6%;color:#293642;font:16px/1.6 "Segoe UI",Arial,sans-serif}
+header{text-align:center;align-self:start;position:sticky;top:42px}
+header img{display:block;width:150px;margin:0 auto 18px}
+header nav{justify-content:center;margin-top:14px;gap:8px}
+header nav a{display:grid;place-items:center;width:40px;height:40px;color:#193b56}
+header nav a:hover,header nav a:focus-visible,h3 a:hover{color:#08758b;text-decoration:none}
+header i{font:23px Brands}
+header .email{font:21px Solid}
+h1,h2,h3{margin:0;line-height:1.22;letter-spacing:-.03em}
+h1,h2{font:600 27px/1.25 Georgia,serif;color:#193b56}
+h2{font-size:25px;border-bottom:1px solid #dbe4ea;padding-bottom:9px}
+article{display:grid;grid-template-columns:29% 1fr;gap:24px;align-items:center;padding:26px 0;font-size:15px;color:#52616a}
+article+article{border-top:1px solid #edf0f3}
+article img{width:100%}
+small{display:block;margin:5px 0 12px;color:#435464;font-size:14px}
+small strong{color:#08758b}
+h3{color:#193b56;font-size:19px;line-height:1.35;margin:0 0 8px;letter-spacing:-.012em}
+article nav{gap:16px;font-size:14px}
+article nav a{border-bottom:1px solid #b6d7dc}
+article nav a:hover{border-color:currentColor;text-decoration:none}
+p{margin:8px 0 10px}
+main>p{margin:14px 0}
+main>p+h2{margin-top:36px}
+b{color:#182933}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:auto;font-size:15px;font-weight:600}
+a{color:#08758b;text-decoration:none}
+h3 a{color:inherit}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+footer{grid-column:2;margin:20px 0;color:#52616a;font-size:14px}
+@media(max-width:860px){
+ body{display:block;margin:28px auto;width:88%}
+ header{position:static;padding-bottom:36px}
+ header img{width:110px;margin:0 auto 10px}
+}
+@media(max-width:580px){
+ article{display:block}
+ article img{display:block;max-width:320px;margin:0 auto 18px}
 }
 </style>
-<header><b>CZ.</b><button id="language">English</button></header>
-<main>
-<section>
+<header>
+<img src="images/portrait.png" alt="Chongyao Zhao">
 <div>
-<small>● &nbsp; <span class="zh">计算机图形学 / 物理仿真</span><span class="en">COMPUTER GRAPHICS / SIMULATION</span></small>
-<h1>Chongyao<br><em>Zhao</em><span>赵崇遥</span></h1>
-<p class="zh">我毕业于浙江大学，目前在游戏行业工作。我关注如何用数值方法模拟物体的运动，从细杆的弯曲和扭转，到大型结构的振动。</p>
-<p class="en">I graduated from Zhejiang University and now work in the games industry. I study numerical methods for simulating motion, from the bending and twisting of slender rods to the vibration of large structures.</p>
-<nav><a href="mailto:chongyao_zhao1996@qq.com"><span class="zh">邮箱</span><span class="en">Email</span> ↗</a><a href="https://github.com/Chongyao">GitHub ↗</a><a href="https://orcid.org/0009-0002-7401-7051">ORCID ↗</a></nav>
+<h1>Chongyao Zhao</h1>
+<nav aria-label="Contact and profiles">
+  <a href="mailto:chongyao_zhao1996@qq.com" aria-label="Email" title="Email"><i class="email" aria-hidden="true">&#xf0e0;</i></a>
+  <a href="https://github.com/Chongyao" aria-label="GitHub" title="GitHub"><i aria-hidden="true">&#xf09b;</i></a>
+  <a href="https://orcid.org/0009-0002-7401-7051" aria-label="ORCID" title="ORCID"><i aria-hidden="true">&#xf8d2;</i></a>
+</nav>
 </div>
-<figure><svg viewBox="0 0 400 400" aria-hidden="true"></svg><img src="images/portrait.png" alt="赵崇遥"></figure>
-</section>
-<h2><span class="zh">研究论文</span><span class="en">Selected publications</span> <small>/ 02</small></h2>
+</header>
+<main>
+<h2>About Me</h2>
+<p>I currently work in the games industry. I earned my Ph.D. from <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> under the supervision of Prof. Jin Huang at the State Key Lab of CAD&amp;CG.</p>
+<p>My research focuses on physical simulation. I study how the choice of numerical algorithms and the way we represent a system’s degrees of freedom affect the balance between accuracy and speed. My work spans preconditioner design, basis function optimization, multiscale analysis, and domain decomposition.</p>
+<p>I’m also interested in embodied intelligence and physical AI.</p>
+<h2>Publications</h2>
 <article>
 <img src="images/papers/component-modes.png" alt="Component modes">
 <div>
-<small>SIGGRAPH 2026 · ACM Transactions on Graphics 45(4), 36</small>
-<h3><a href="https://doi.org/10.1145/3811279"><span class="zh">面向大规模特征值问题的多分区部件模态综合法</span><span class="en">Component Modes Synthesis Method with Multiple Partitions for Large-scale Eigenvalue Problem</span></a></h3>
+<h3><a href="https://doi.org/10.1145/3811279">Component Modes Synthesis Method with Multiple Partitions for Large-scale Eigenvalue Problem</a></h3>
 <b>Chongyao Zhao</b>, Junzhou Yin, Hujun Bao, Jin Huang
-<p class="zh">将多组空间错开的分区中的子结构模态组合起来，更准确地求解大型结构的振动模态。</p>
-<p class="en">Combining local modes from spatially staggered partitions improves the accuracy of vibration analysis for large structures.</p>
-<nav><a href="https://doi.org/10.1145/3811279">DOI ↗</a></nav>
+<small><strong>SIGGRAPH 2026</strong> · <em>ACM Transactions on Graphics</em> 45(4), 36</small>
+<nav aria-label="Component modes resources"><a href="https://doi.org/10.1145/3811279">Paper</a></nav>
 </div></article>
 <article>
 <img src="images/papers/cosserat-rods.png" alt="Cosserat rods">
 <div>
-<small>Pacific Graphics 2022 · Computer Graphics Forum 41(7), 567–578</small>
-<h3><a href="https://doi.org/10.1111/cgf.14701"><span class="zh">基于紧凑表示的不可伸长 Cosserat 杆高效稳定仿真</span><span class="en">Efficient and Stable Simulation of Inextensible Cosserat Rods by a Compact Representation</span></a></h3>
+<h3><a href="https://doi.org/10.1111/cgf.14701">Efficient and Stable Simulation of Inextensible Cosserat Rods by a Compact Representation</a></h3>
 <b>Chongyao Zhao</b>, Jinkeng Lin, Tianyu Wang, Hujun Bao, Jin Huang
-<p class="zh">用起点位置和各杆段的轴角表示描述细杆，让它在弯曲、扭转和打结时严格保持长度。</p>
-<p class="en">Encoding each segment’s orientation relative to a fixed coordinate frame lets a rod bend, twist and knot without stretching.</p>
-<nav><a href="https://doi.org/10.1111/cgf.14701">DOI ↗</a><a href="https://wtyatzoo.github.io/peer_reviewed/22/compact_rod_22.pdf">PDF ↗</a><a href="https://diglib.eg.org/items/1e3c7770-af98-4092-965c-14d12e601982"><span class="zh">演示视频</span><span class="en">Video</span> ↗</a></nav>
+<small><strong>Pacific Graphics 2022</strong> · <em>Computer Graphics Forum</em> 41(7), 567–578</small>
+<nav aria-label="Cosserat rods resources">
+  <a href="https://doi.org/10.1111/cgf.14701">Paper</a>
+  <a href="https://wtyatzoo.github.io/peer_reviewed/22/compact_rod_22.pdf">PDF</a>
+  <a href="https://diglib.eg.org/items/1e3c7770-af98-4092-965c-14d12e601982">Video</a>
+</nav>
 </div></article>
 </main>
-<footer>© Chongyao Zhao <a href="#"><span class="zh">回到顶部</span><span class="en">Back to top</span> ↑</a></footer>
-<script>
-const switcher = document.querySelector('#language');
-function setLanguage(en) {
-  document.documentElement.lang = en ? 'en' : 'zh-CN';
-  switcher.textContent = en ? '中文' : 'English';
-}
-setLanguage(location.hash === '#en' || (!location.hash && !navigator.language.startsWith('zh')));
-switcher.onclick = () => {
-  const en = document.documentElement.lang !== 'en';
-  setLanguage(en);
-  location.hash = en ? 'en' : 'zh';
-};
-const svg = document.querySelector('svg');
-for (let i=0; i<21; i++) {
-  const wave = document.createElementNS(svg.namespaceURI,'path');
-  wave.setAttribute('d',`M0 ${170+i*3} C95 ${-80+i*13} 285 ${510-i*11} 400 ${170+i*3}`);
-  svg.append(wave);
-}
-</script>
+<footer>© Chongyao Zhao</footer>
 </html>
