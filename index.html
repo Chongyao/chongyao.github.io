@@ -4,11 +4,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chongyao Zhao | Computer Graphics</title>
 <link rel="icon" href="images/portrait.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&amp;display=swap">
 <style>
 @font-face{font-family:Brands;src:url("assets/webfonts/fa-brands-400.woff2") format("woff2");font-display:block}
 @font-face{font-family:Solid;src:url("assets/webfonts/fa-solid-900.woff2") format("woff2");font-display:block}
 *{box-sizing:border-box}
-body{margin:64px auto;width:min(1080px,91%);display:grid;grid-template-columns:220px 1fr;gap:0 6%;color:#293642;font:16px/1.6 "Segoe UI",Arial,sans-serif}
+body{margin:64px auto;width:min(1080px,91%);display:grid;grid-template-columns:220px 1fr;gap:0 6%;color:#293642;font:19px/1.5 "Crimson Pro",Cambria,Georgia,serif}
 header{text-align:center;align-self:start;position:sticky;top:42px}
 header img{display:block;width:150px;margin:0 auto 18px}
 header nav{justify-content:center;margin-top:14px;gap:8px}
@@ -16,16 +18,19 @@ header nav a{display:grid;place-items:center;width:40px;height:40px;color:#193b5
 header nav a:hover,header nav a:focus-visible,h3 a:hover{color:#08758b;text-decoration:none}
 header i{font:23px Brands}
 header .email{font:21px Solid}
-h1,h2,h3{margin:0;line-height:1.22;letter-spacing:-.03em}
-h1,h2{font:600 27px/1.25 Georgia,serif;color:#193b56}
-h2{font-size:25px;border-bottom:1px solid #dbe4ea;padding-bottom:9px}
-article{display:grid;grid-template-columns:29% 1fr;gap:24px;align-items:center;padding:26px 0;font-size:15px;color:#52616a}
+.location{font-size:17px;color:#52616a}
+.location i{font:14px Solid;margin-right:6px}
+h1,h2,h3{margin:0;line-height:1.2;font-weight:600;color:#193b56}
+h1{font-size:29px}
+h2{font-size:28px;border-bottom:1px solid #dbe4ea;padding-bottom:9px}
+article{display:grid;grid-template-columns:29% 1fr;gap:24px;align-items:center;padding:26px 0;font-size:17px;color:#52616a}
 article+article{border-top:1px solid #edf0f3}
 article img{width:100%}
-small{display:block;margin:5px 0 12px;color:#435464;font-size:14px}
+small{display:block;margin:5px 0 12px;color:#435464;font-size:16px}
 small strong{color:#08758b}
-h3{color:#193b56;font-size:19px;line-height:1.35;margin:0 0 8px;letter-spacing:-.012em}
-article nav{gap:16px;font-size:14px}
+h3{font-size:21px;line-height:1.22;margin-bottom:8px}
+b,strong{font-weight:600}
+article nav{gap:16px;font-size:16px}
 article nav a{border-bottom:1px solid #b6d7dc}
 article nav a:hover{border-color:currentColor;text-decoration:none}
 p{margin:8px 0 10px}
@@ -51,9 +56,11 @@ footer{grid-column:2;margin:20px 0;color:#52616a;font-size:14px}
 <img src="images/portrait.png" alt="Chongyao Zhao">
 <div>
 <h1>Chongyao Zhao</h1>
+<p class="location"><i aria-hidden="true">&#xf3c5;</i>Shanghai, China</p>
 <nav aria-label="Contact and profiles">
   <a href="mailto:chongyao_zhao1996@qq.com" aria-label="Email" title="Email"><i class="email" aria-hidden="true">&#xf0e0;</i></a>
   <a href="https://github.com/Chongyao" aria-label="GitHub" title="GitHub"><i aria-hidden="true">&#xf09b;</i></a>
+  <a href="https://www.linkedin.com/in/chongyao-zhao-758b86205/" aria-label="LinkedIn" title="LinkedIn"><i aria-hidden="true">&#xf08c;</i></a>
   <a href="https://orcid.org/0009-0002-7401-7051" aria-label="ORCID" title="ORCID"><i aria-hidden="true">&#xf8d2;</i></a>
 </nav>
 </div>
@@ -61,7 +68,7 @@ footer{grid-column:2;margin:20px 0;color:#52616a;font-size:14px}
 <main>
 <h2>About Me</h2>
 <p>I currently work in the games industry. I earned my Ph.D. from <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> under the supervision of Prof. Jin Huang at the State Key Lab of CAD&amp;CG.</p>
-<p>My research focuses on physical simulation. I study how the choice of numerical algorithms and the way we represent a system’s degrees of freedom affect the balance between accuracy and speed. My work spans preconditioner design, basis function optimization, multiscale analysis, and domain decomposition.</p>
+<p>My primary research area is <strong>computer graphics</strong>, with a focus on physical simulation. I balance accuracy and speed by choosing numerical methods and representations of degrees of freedom. My work spans preconditioner design, basis function optimization, multiscale analysis, and domain decomposition.</p>
 <p>I’m also interested in embodied intelligence and physical AI.</p>
 <h2>Publications</h2>
 <article>
